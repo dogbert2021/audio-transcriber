@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "audio-transcriber-local-mlx"
+version = "0.1.0"
+description = "CLI for transcribing dialogue-heavy MP3 logs with MLX Whisper and speaker diarization"
+authors = [{name = "Codex Assistant"}]
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "mlx>=0.15",
+    "mlx-audio-plus>=0.1.4",
+    "pyannote.audio>=3.2.0",
+    "numpy>=1.26",
+    "soundfile>=0.12",
+    "tiktoken>=0.8",
+    "numba>=0.60",
+]
+
+[project.optional-dependencies]
+dev = ["ruff>=0.8"]
+
+[project.scripts]
+dialogue-transcriber = "dialogue_transcriber.cli:main"
+
+[tool.setuptools]
+packages = ["dialogue_transcriber"]

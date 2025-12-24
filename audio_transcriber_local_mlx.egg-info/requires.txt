@@ -1,0 +1,10 @@
+mlx>=0.15
+mlx-audio-plus>=0.1.4
+pyannote.audio>=3.2.0
+numpy>=1.26
+soundfile>=0.12
+tiktoken>=0.8
+numba>=0.60
+
+[dev]
+ruff>=0.8

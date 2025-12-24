@@ -1,0 +1,10 @@
+README.md
+pyproject.toml
+audio_transcriber_local_mlx.egg-info/PKG-INFO
+audio_transcriber_local_mlx.egg-info/SOURCES.txt
+audio_transcriber_local_mlx.egg-info/dependency_links.txt
+audio_transcriber_local_mlx.egg-info/entry_points.txt
+audio_transcriber_local_mlx.egg-info/requires.txt
+audio_transcriber_local_mlx.egg-info/top_level.txt
+dialogue_transcriber/__init__.py
+dialogue_transcriber/cli.py

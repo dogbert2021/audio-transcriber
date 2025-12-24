@@ -1,0 +1,2 @@
+[console_scripts]
+dialogue-transcriber = dialogue_transcriber.cli:main
